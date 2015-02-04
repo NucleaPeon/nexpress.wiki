@@ -13,7 +13,7 @@ By default, Nexpress will assume the following:
     port: 8080
       / : ./index.html
 
-When you navigate to http://localhost:8080, you will be met with the current directory's `index.html` page if it exists, otherwise you will be presented with a basic html 404 message.
+When you navigate to `http://localhost:8080`, you will be met with the current directory's `index.html` page if it exists, otherwise you will be presented with a basic html `404` message.
 
     404 Page Not Found: ./index.htmlError: ENOENT, open './index.html'
 
