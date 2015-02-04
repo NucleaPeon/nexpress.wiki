@@ -15,7 +15,7 @@ Please file an issue for features you want to see or how you would prefer the cu
 3. [Adding Routes and Caching Them](Adding-Routes-and-Caching-Them)
 4. [Static Routing and Directories](Static-Routing-and-Directories)
 5. Error Handling
-6. Favicons
+6. [Favicons](Favicons)
 
 ## Customized Usage
 
