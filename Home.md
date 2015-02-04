@@ -24,6 +24,7 @@ Please file an issue for features you want to see or how you would prefer the cu
 3. Introduction to node-simple-sessions
 4. Introduction to nexpress-auth Module
 5. Authorized Sessions
+6. HTTPS
 
 ## Full Bore Usage
 
