@@ -12,7 +12,7 @@ Please file an issue for features you want to see or how you would prefer the cu
 
 1. [Setting up a Web Server in Nexpress](Setting-up-a-Web-Server-in-Nexpress)
 2. [Default Options and How To Change Them](Default-Options-and-How-To-Change-Them)
-3. Adding Routes and Caching Them
+3. [Adding Routes and Caching Them](Adding-Routes-and-Caching-Them)
 4. Static Routing and Directories
 5. Error Handling
 6. Favicons
