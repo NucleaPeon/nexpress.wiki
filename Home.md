@@ -20,8 +20,8 @@ Please file an issue for features you want to see or how you would prefer the cu
 ## Customized Usage
 
 1. [When to Use GET and POST](When-to-Use-GET-and-POST)
-2. Utilizing SSI (Server Side Includes)
-3. Introduction to node-simple-sessions
+2. [Utilizing SSI (Server Side Includes)](Utilizing-SSI-(Server-Side-Includes))
+3. [Introduction to Sessions](Introduction-to-Sessions)
 4. Introduction to nexpress-auth Module
 5. Authorized Sessions
 6. Cookies
